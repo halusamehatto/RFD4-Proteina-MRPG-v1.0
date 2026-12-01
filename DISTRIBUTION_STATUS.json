@@ -28,5 +28,11 @@
   "build_checks": "Static syntax, source/licence correspondence, package CRC/size/SHA",
   "compiled_dotnet_control": "NOT_PUBLISHED_PENDING_SEPARATE_TERMS",
   "update_workflow": "MAIN_BRANCH_NO_RELEASE",
-  "older_A009_snapshot": "WITHDRAWN_FROM_CURRENT_DISTRIBUTION_HISTORY_RETAINED"
+  "older_A009_snapshot": "WITHDRAWN_FROM_CURRENT_DISTRIBUTION_HISTORY_RETAINED",
+  "example_bundle": {
+    "name": "RFD4-Preview-with-NEO-RubisC-B108.zip",
+    "sha256": "d4e07a7f2700724aecb40376b3d93654f4bce8de6e3070949c513c162590822a",
+    "sample": "X-15 B108, 222 residues, RF3 apo prediction",
+    "experimental_activity_verified": false
+  }
 }
