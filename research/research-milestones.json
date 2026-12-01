@@ -1,0 +1,27 @@
+{
+  "research_start_date": "2026-07-09",
+  "start_date_source": "Project author, 2026-12-01",
+  "august_presentation": {
+    "subject": "NEO-RubisC / CO2 fixation research concept",
+    "office_document_timestamps": {
+      "created": "2026-08-12T07:48:45Z",
+      "modified": "2026-08-17T01:17:58Z"
+    },
+    "sha256": "c2eee4472cb48e288714dd61ee98ebe45f2c48f2017a85703a3e016d24fa34b0"
+  },
+  "x14": {
+    "started_jst": "2026-10-29T05:20:14+09:00",
+    "status": "CLOSED_SCIENTIFIC_TARGET_UNMET_X15_HANDOFF_READY",
+    "new_generated": 50,
+    "new_sequence_redesigns": 9,
+    "new_qualified": 0,
+    "source_sha256": "708f9281c94ebb1c92c2cf27b5195a4996c2c4c499aefa3e5a4e40149f95fe4b"
+  },
+  "x15": {
+    "all108_science_blocks_preserved": true,
+    "indexed_summary_files": 108,
+    "last_science_run": "X15-LOCAL-B108-20261108",
+    "qualified_candidates": 0,
+    "source_closeout_summary_sha256": "d28082105a23c9551ec9d1a549b6d2bb26fac0eb55f349f95a505d96d63575cf"
+  }
+}

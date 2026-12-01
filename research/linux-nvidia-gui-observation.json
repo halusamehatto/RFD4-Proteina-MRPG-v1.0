@@ -1,0 +1,43 @@
+{
+  "scope": "Historical development build, synthetic 200-residue benchmark, separate from B108 and the public offline preview",
+  "observed_at": "2026-11-29T05:00:39.2755372+09:00",
+  "hardware": "Linux NVIDIA A4000",
+  "GUI_source_commit": "f876ae79e09a530c54012fe387ac31f379af8004",
+  "run_id": "rbBgqOh641iGb2CLP",
+  "observed_GUI_actions": [
+    "Select standard synthetic N200 MRPG sample",
+    "Prepare original registered scientific conditions",
+    "Save plan rev7",
+    "Click execute saved plan",
+    "Observe real generation and independent CPU evaluation",
+    "Pause request accepted and admission closed",
+    "Continue same run and original deadline",
+    "Observe calculation complete with scientific qualification explicitly unknown",
+    "Display actual independent model 1 with 1629 atoms and real metrics",
+    "Use native GTK save dialogs for new FASTA and generation CIF",
+    "Observe both destination copy and readback confirmation"
+  ],
+  "recorded_job_seconds": 413.7109067,
+  "generated_structure_atoms": 1629,
+  "independent_structure_atoms": 1629,
+  "saved_files": {
+    "FASTA": {
+      "sha256": "a16e42306697ffb90c35ce26f293076f94d7d5f7363446f0f4121311c7ba1c25",
+      "bytes": 221
+    },
+    "CIF": {
+      "sha256": "1401aea616f384368c5e9fbda41475cbff83429c229d47ac4d1dfafec9baa45d",
+      "bytes": 306633
+    }
+  },
+  "execution_status": "COMPLETE_EXECUTION_UNQUALIFIED",
+  "qualification": "UNQUALIFIED",
+  "limitations": [
+    "Synthetic graph benchmark, scientific qualification UNQUALIFIED",
+    "Pause tested admission closure and continuation; full coherent drain not demonstrated",
+    "QM/MM not computed",
+    "Distribution rights REVIEW_REQUIRED; no public release qualification",
+    "No Intel, AMD, M4 or Qualcomm acceptance inferred from NVIDIA result"
+  ],
+  "source_record_sha256": "877fa2ebe38d0966fc10a8e5cc57f457b9c45abeb840b2472f5bd39a30c3394b"
+}

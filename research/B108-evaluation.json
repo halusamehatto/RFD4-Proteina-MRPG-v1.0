@@ -1,0 +1,23 @@
+{
+  "run": "X15-LOCAL-B108-20261108",
+  "updated_jst": "2026-11-08T13:14:43.907002+09:00",
+  "method": "RF3 apo prediction",
+  "length": 222,
+  "atoms": 1718,
+  "source_mmcif_sha256": "7b0896e1a60bf4f9fd1ee1d90e2097b6d6b4e650fa01116d08e2b68486542bd7",
+  "PDB_sha256": "337c222359054dcf1490f40390a6c2fc7b3ea0ea4ce6e18cb999b80b94dcfe08",
+  "FASTA_sha256": "61ccdcd2dc91bea179d032925d6b571e5b43e281d88d533d4d2dc34c376c8c22",
+  "metrics": {
+    "core_CA_RMSD_A": 0.28778023520122836,
+    "functional_heavy_core_aligned_RMSD_A": 1.572673778066232,
+    "active_CA_core_aligned_RMSD_A": 0.42444738821374967,
+    "gates": {
+      "core_CA_le_2p5A": "PASS",
+      "functional_heavy_le_1A": "FAIL",
+      "active_CA_le_1p5A": "PASS"
+    }
+  },
+  "qualified_candidates": 0,
+  "experimental_activity_verified": false,
+  "original_summary_sha256": "a09990631ed4d09bf1afae965adf85b2eb985119c6ae45d3d46ed734168ac4ac"
+}

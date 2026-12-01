@@ -1,0 +1,8 @@
+{
+  "schema": "rfd4.planning-structure-preview/1",
+  "project": {
+    "name": "NEO-RubisC B108",
+    "description": "X-15最終候補。222残基。基質を含まない状態を予測した構造で、酵素活性は未確認です。",
+    "mrpg_conditions": "観察メモ\n・リボン表示で鎖の折りたたみを確認する。\n・Stick表示に切り替え、気づいたことを書き留める。"
+  }
+}
