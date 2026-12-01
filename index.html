@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <title>RFD4 Planning &amp; Structure Viewer Preview</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="3Dmol-min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">R</span><div><strong>RFD4</strong><span>Planning &amp; Structure Viewer</span></div></div>
+    <div class="version">DEVELOPMENT PREVIEW <span class="local-dot">●</span> LOCAL ONLY</div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">STRUCTURE · NOTES · PLANNING</p><h1>構造を見ながら、設計の下書きを。</h1><p class="lead">手元のPDBファイルを表示し、プロジェクトとMRPG条件のメモをJSONに保存できます。</p></div>
+      <span class="preview-tag">独立プレビュー</span>
+    </section>
+    <div class="scope-note" role="note"><strong>このページは閲覧・メモ専用です。</strong> 科学計算、タンパク質生成、条件の科学的検証、AIへの送信は行いません。RFD4本体の完成版ではありません。</div>
+    <div class="workspace">
+      <section class="viewer-panel" aria-labelledby="structure-title">
+        <div class="panel-heading"><div><span class="step">01</span><h2 id="structure-title">構造を見る</h2></div><label class="button primary file-button">PDBを開く<input id="pdb-file" type="file" accept=".pdb,.ent,text/plain"></label></div>
+        <div class="viewer-toolbar"><label for="display-style">表示</label><select id="display-style"><option value="cartoon">Cartoon · リボン</option><option value="stick">Stick · 結合</option><option value="line">Line · 線</option><option value="sphere">Sphere · 原子</option></select><button id="reset-view" type="button" disabled>表示をリセット</button></div>
+        <div class="structure-stage" id="structure-stage"><div class="viewer-empty" id="viewer-empty"><span class="empty-orbit" aria-hidden="true">◎</span><strong>ローカルのPDBを選択してください</strong><p>ドラッグで回転、ホイールで拡大・縮小。<br>外部の構造データベースには接続しません。</p></div></div>
+        <p class="file-status" id="pdb-status" role="status" aria-live="polite">未読込 · PDB / ENT、最大8 MiB・100,000原子レコード</p>
+        <p class="help">構造ファイルはJSON下書きに含まれません。次回表示する際は同じPDBを選択してください。</p>
+      </section>
+      <section class="draft-panel" aria-labelledby="draft-title">
+        <div class="panel-heading"><div><span class="step">02</span><h2 id="draft-title">設計メモを残す</h2></div><span id="draft-state" class="draft-state">新しい下書き</span></div>
+        <div class="draft-fields">
+          <label for="project-name">プロジェクト名</label><input id="project-name" type="text" maxlength="120" value="無題の設計メモ" autocomplete="off" spellcheck="false">
+          <label for="project-description">説明</label><textarea id="project-description" maxlength="12000" rows="4" placeholder="目的、構造の観察、検討したいことなど"></textarea>
+          <label for="mrpg-conditions">MRPG条件の下書き <span class="field-note">自由記述・未検証</span></label><textarea id="mrpg-conditions" maxlength="20000" rows="9" placeholder="状態、相互作用、制約などのメモを記入してください。&#10;ここでの入力は実行用の設定や検証済み計画には変換されません。" spellcheck="false"></textarea>
+        </div>
+        <div class="draft-actions"><button id="save-draft" class="button primary" type="button">JSONに保存</button><label class="button file-button">JSONを開く<input id="json-file" type="file" accept=".json,application/json"></label><button id="new-draft" class="button subtle" type="button">新規</button></div>
+        <p id="draft-status" class="draft-status" role="status" aria-live="polite">保存・読込は、このプレビュー専用の下書きJSONです。</p>
+        <div class="privacy-card"><span aria-hidden="true">↳</span><div><strong>ファイルはこのページ内で扱います</strong><p>アップロード、クラウド保存、アクセス解析、API接続は実装していません。保存はご自身のブラウザーのダウンロード操作です。</p></div></div>
+      </section>
+    </div>
+    <noscript><p class="scope-note">このプレビューにはJavaScriptとWebGL対応のブラウザーが必要です。</p></noscript>
+  </main>
+  <footer><span>RFD4 Browser Development Preview · v1.0-preview · 2026-12-01</span><div><a href="README_BROWSER_PREVIEW.md">使い方・制限</a><a href="README_BROWSER_PREVIEW.md#license">本プレビューのBSDライセンス</a><a href="THIRD_PARTY_NOTICES.txt">第三者ライセンス</a></div></footer>
+</body>
+</html>
