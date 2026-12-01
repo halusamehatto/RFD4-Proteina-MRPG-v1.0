@@ -1,0 +1,15 @@
+RFD4-Proteina MRPG v1.0 development source publication
+
+This integration includes inherited RFD4-MRPG v0.3 scientific and storage code.
+Upstream models, model weights and databases are separate works. They are not
+redistributed by this development package. Preserve their own notices and terms.
+
+RFD4-Proteina: RosettaCommons/NVIDIA contributors; BSD-3-Clause notices.
+Diffusers: Hugging Face and contributors; Apache-2.0 with component notices.
+Boltz: Boltz contributors; MIT code/weights as stated by the pinned upstream.
+RF3, OpenFold3, LigandMPNN and other optional tools: see the exact code/weight/
+runner license evidence registered for each local route. Do not infer a route's
+license from another tool's license or directory name.
+
+The integration does not claim independent authorship of upstream models.
+This source snapshot is publicly distributed as an incomplete development version. No DOI is registered. Runtime and learned-weight distribution require their separate exact component permissions.

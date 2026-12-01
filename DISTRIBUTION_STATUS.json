@@ -1,0 +1,14 @@
+{
+  "version": "1.0-development",
+  "published_source_commit": "060fb7a7091ef69f87be2575c4713caa649c8728",
+  "source_archive": "RFD4-MRPG-v1.0-Development-Control-Source.zip",
+  "source_sha256": "7ca3d5226324ec14d4522a1bf9b200841dfae307a47c9ab464d4b002a9fc6942",
+  "source_members": 897,
+  "source_redistribution_review": "PERMITTED_SOURCE_ONLY",
+  "compiled_control_distribution": "PENDING_SEPARATE_DOTNET_TERMS",
+  "full_scientific_distribution": "NOT_COMPLETE",
+  "learned_weights_included": false,
+  "product_tests": "NOT_RUN",
+  "release_workflow": "MAIN_BRANCH_UPDATES_NO_RELEASE",
+  "old_A009_archive": "WITHDRAWN_FROM_CURRENT_DISTRIBUTION"
+}
