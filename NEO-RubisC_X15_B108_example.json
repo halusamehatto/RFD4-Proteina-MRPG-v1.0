@@ -1,0 +1,21 @@
+{
+  "example": "NEO-RubisC X-15 latest recorded sequence example",
+  "file": "NEO-RubisC_X15_B108_latest.fasta",
+  "source_run_id": "X15-LOCAL-B108-20261108",
+  "sequence_update_jst": "2026-11-08T13:08:14.976269+09:00",
+  "last_X15_science_run": true,
+  "amino_acid_length": 222,
+  "FASTA_records": 1,
+  "original_header_preserved": true,
+  "original_bytes_preserved": true,
+  "FASTA_file_sha256": "61ccdcd2dc91bea179d032925d6b571e5b43e281d88d533d4d2dc34c376c8c22",
+  "sequence_sha256": "f7eeba1d3b13692e2cb4bee265227896708d18e0bd8496fa877be1cae33fd8b8",
+  "original_status": "B108_ASP_PRO_MOTIF_REMOVAL_COMPLETE_UNQUALIFIED",
+  "qualified_candidates": 0,
+  "method": "Project sequence update from an existing X-15 candidate; one D16E substitution. This historical X-15 output is separate from the currently published browser preview.",
+  "experimental_activity_verified": false,
+  "new_scientific_execution_for_publication": false,
+  "authorization": "User explicitly requested public GitHub publication of one latest X-15 NEO-RubisC FASTA.",
+  "software_usage_scope_recorded": "VERIFIED_ALLOWED_PROJECT_ANALYTIC_SCOPE",
+  "patents_or_FTO_or_enzyme_rights_assessment": "NOT_ASSESSED"
+}
